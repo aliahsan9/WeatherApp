@@ -1,0 +1,45 @@
+/* Full background with weather image */
+.weather-container {
+  min-height: 100vh;
+  background: url('/weather.jpg')
+//   background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80')
+    no-repeat center center/cover;
+  padding: 20px;
+}
+
+/* Glassmorphism card */
+.weather-card {
+  max-width: 450px;
+  width: 100%;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+/* Input styles */
+input.form-control {
+  border-radius: 10px 0 0 10px;
+  border: none;
+}
+button.btn-primary {
+  border-radius: 0 10px 10px 0;
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  border: none;
+}
+
+/* Weather details */
+.city-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.temperature {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+i {
+  font-size: 1.8rem;
+}

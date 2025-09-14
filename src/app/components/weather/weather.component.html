@@ -1,0 +1,39 @@
+<div class="weather-container d-flex align-items-center justify-content-center">
+  <div class="card weather-card text-center p-4 shadow-lg" data-aos="zoom-in">
+    <h3 class="mb-3">🌦️ Weather Checker</h3>
+
+    <!-- Search Input -->
+    <div class="input-group mb-3">
+      <input type="text" [(ngModel)]="city" placeholder="Enter city name" class="form-control" />
+      <button (click)="getWeather()" class="btn btn-primary">Check</button>
+    </div>
+
+    <!-- Weather Data -->
+    <div *ngIf="weatherData" class="mt-4" data-aos="fade-up">
+      <h4 class="city-name">
+        <i class="bi bi-geo-alt-fill text-danger"></i> {{ weatherData.name }}
+      </h4>
+      <h2 class="temperature display-4 fw-bold">
+        {{ weatherData.main.temp }}°C
+      </h2>
+
+      <div class="row mt-3 gy-3">
+        <div class="col-6">
+          <i class="bi bi-droplet text-info"></i>
+          <p class="mb-0">Humidity</p>
+          <strong>{{ weatherData.main.humidity }}%</strong>
+        </div>
+        <div class="col-6">
+          <i class="bi bi-wind text-secondary"></i>
+          <p class="mb-0">Wind</p>
+          <strong>{{ weatherData.wind.speed }} m/s</strong>
+        </div>
+        <div class="col-12 mt-3">
+          <i class="bi bi-cloud-sun text-warning"></i>
+          <p class="mb-0">Condition</p>
+          <strong class="text-capitalize">{{ weatherData.weather[0].description }}</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
